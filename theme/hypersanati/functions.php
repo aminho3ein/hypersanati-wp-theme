@@ -6826,3 +6826,12 @@ require_once __DIR__ . '/inc/hsb-family-index.php';
 if (is_admin()) {
     require_once __DIR__ . '/inc/hsb-family-index-admin.php';
 }
+
+
+/* HSB LEGAL SHARED SETTINGS */
+require_once get_template_directory() . '/inc/hsb-legal-settings.php';
+
+/* HSB LEGAL ADMIN MODULE */
+if (is_admin()) {
+    require_once get_template_directory() . '/inc/hsb-legal-admin.php';
+}

@@ -280,9 +280,14 @@ $footer_links = array(
               </p>
             </div>
 
-            <a class="btn btn-primary" href="<?php echo esc_url(home_url('/cart/')); ?>">
-              مشاهده پیش‌فاکتور
-            </a>
+            <div class="site-footer__cta-actions">
+              <a class="btn btn-primary" href="<?php echo esc_url(home_url('/cart/')); ?>">
+                مشاهده پیش‌فاکتور
+              </a>
+              <a class="btn btn-primary" href="<?php echo esc_url(add_query_arg('hsb_view', 'direct', home_url('/cart/'))); ?>">
+                مشاهده سبد خرید
+              </a>
+            </div>
           </div>
 
 

@@ -75,6 +75,7 @@
     var placeholder = document.createElement('div');
     placeholder.className = 'hsb-legal__sidebar-placeholder';
     placeholder.setAttribute('aria-hidden', 'true');
+    placeholder.style.display = 'none';
     layout.insertBefore(placeholder, sidebar);
     var desktop = window.matchMedia('(min-width: 951px)');
     var pinned = false;
