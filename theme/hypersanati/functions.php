@@ -6835,3 +6835,11 @@ require_once get_template_directory() . '/inc/hsb-legal-settings.php';
 if (is_admin()) {
     require_once get_template_directory() . '/inc/hsb-legal-admin.php';
 }
+
+
+/* HSB EXTERNAL INTEGRATIONS - TOROB V1 */
+$hsb_torob_adapter_file = __DIR__ . '/inc/integrations/torob/adapter.php';
+
+if (is_readable($hsb_torob_adapter_file)) {
+    require_once $hsb_torob_adapter_file;
+}
