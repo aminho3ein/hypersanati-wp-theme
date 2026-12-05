@@ -316,6 +316,9 @@ if (empty($items)) {
                                 قیمت نهایی کالاها را بررسی می‌کند.
                             </small>
 
+                            <?php do_action('hom_render_cart_contact_consent', 'preinvoice'); ?>
+
+
                         </div>
 
                     </aside>

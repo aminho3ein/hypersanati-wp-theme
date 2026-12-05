@@ -105,6 +105,9 @@ $items = $cart->get_cart();
                         پیش از پرداخت، اطلاعات سفارش و نشانی تحویل
                         را بررسی کنید.
                     </small>
+
+                    <?php do_action('hom_render_cart_contact_consent', 'direct'); ?>
+
                 </div>
             </aside>
 
