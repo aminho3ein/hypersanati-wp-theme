@@ -405,3 +405,6 @@ if (!$hsb_order_tracking_url) {
     onclick="closeMobileMenu()"
   ></div>
 </div>
+
+<?php /* HSB SECURITY NOTICE V1 */
+if (function_exists('hsb_security_notice_render')) { hsb_security_notice_render(); } ?>

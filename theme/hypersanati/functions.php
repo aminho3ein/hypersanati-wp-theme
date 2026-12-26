@@ -9,6 +9,9 @@ if (!defined('ABSPATH')) exit;
 
 require_once get_template_directory() . '/inc/footer-admin.php';
 
+/* HSB SECURITY NOTICE V1 */
+require_once __DIR__ . '/inc/hsb-security-notice.php';
+
 /* =========================================================
    ASSET VERSION HELPER
 ========================================================= */
